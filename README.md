@@ -18,8 +18,8 @@ El análisis utiliza el dataset de Lombardo et al. (2022) — 78.682 observacion
 ## Estructura del repositorio
 
 ```
-├── Notebook1_Ingenieria_Dato.ipynb    # ETL: construcción del dataset híbrido
-├── Notebook2_Analisis_Dato.ipynb      # Modelado, evaluación e interpretabilidad
+├── Ingenieria_Dato_Código.ipynb    # ETL: construcción del dataset híbrido
+├── Análisis_Dato_Código.ipynb      # Modelado, evaluación e interpretabilidad
 └── README.md
 ```
 
